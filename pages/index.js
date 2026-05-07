@@ -127,9 +127,9 @@ export default function Home() {
               {" "}
               Hello! I&apos;m <br />
               <span className="font-normal" id="text-shuffle">
-                José Luis
+                KALYAN
                 <br />
-                González{" "}
+                PASUPULETI{" "}
               </span>
             </span>
           </h1>
@@ -142,13 +142,14 @@ export default function Home() {
             className="absolute opacity-0 top-48 md:top-[70%] left-6 md:left-[calc(50%+8rem)] lg:left-[calc(50%+10rem)] text-2xl lg:text-3xl font-thin z-[2] md:z-[1]"
           >
             <span className="hidden md:block">
-              Product
-              <br />
-              designer &<br /> Code lover
+              Senior Software Engineer
+                <br />System Design & Scalability
+                <br />Designing High-Performance Solutions
             </span>
             <span className="block md:hidden">
-              Product designer
-              <br />& Code lover
+              Software Developer
+              <br />System Design & Scalability
+              <br />Designing High-Performance Solutions
             </span>
           </h2>
           <a
@@ -176,125 +177,47 @@ export default function Home() {
               About me
             </h1>
             <h3 className="text-center text-2xl lg:text-3xl font-extralight py-5 reveal">
-             Over <b>20 years</b> of design experience,
-              based in <b>Valencia</b>. 
+             Over <b>12 years</b> of software development experience,
+              focused on building scalable<b> backend and full-stack applications</b>. 
               Nowadays I work as a{" "}
-              <b>Senior UX Designer/Engineer</b> at{" "}
-              <a href="http://www.elastic.co" target="_blank" rel="noreferrer">
-                Elastic
+              <b>Senior Java Developer</b> at{" "}
+              <a href="https://www.breakthrubev.com/" target="_blank" rel="noreferrer">
+                Breakthru Beverage Group
               </a>
-              , making useful and delightful developer tools.
+              , developing high performance web applications.
             </h3>
-            <p className="text-center  text-lg lg:text-xl py-5 font-extralight reveal">
-              Formerly{" "}
-              <a
-                href="http://www.newrelic.com"
-                target="_blank"
-                rel="noreferrer"
-              >
-                New Relic
-              </a>
-              ,{" "}
-              <a href="http://www.qatium.com" target="_blank" rel="noreferrer">
-                Qatium
-              </a>
-              ,{" "}
-              <a href="http://www.idrica.com" target="_blank" rel="noreferrer">
-                Idrica
-              </a>
-              ,{" "}
-              <a
-                href="http://www.globalomnium.com"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Global Omnium
-              </a>
-              ,{" "}
-              <a
-                href="http://www.nectarestudio.com"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Nectar Estudio
-              </a>{" "}
-              among others.
-            </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-base lg:text-lg font-extralight py-5 reveal">
               <div>
-                Huge design thinking and people first advocate, product designer
-                and code lover which means that I like to make interactive
-                artifacts either using design tools or coding with front end
-                languages to solve complex user problems.
+                I have led the development and modernization of complex systems, 
+                building resilient microservices, optimizing application performance, 
+                and implementing robust CI/CD pipelines. My work has improved system scalability, 
+                reduced processing times, and enabled seamless integration across distributed platforms.
                 <br />
                 <br />
-                My strong visual and experiential mindset comes from co-founding
-                and working for digital design agencies in the past.
+                My strong system design and performance-driven mindset 
+                comes from architecting and scaling enterprise applications in complex, high-demand environments.
               </div>
               <div>
-                Teaching was also and important part of my career leading the {" "}
-                <a
-                  href="https://www.esat.es/estudios/postgrado-especializado-en-diseno-y-desarrollo-web-front-end/"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  ID3 post degree
-                </a>
-             
-                {" "} and teaching UX/UI and frontend for 12 years. Sharing knowledge
-                with the future generations.
+                With expertise across backend systems and modern frontend technologies, 
+                I build end-to-end solutions that handle high-volume data and real-time processing. 
+                I focus on clean architecture, performance optimization, and delivering production-ready systems 
+                that create measurable business impact.
                 <br />
                 <br />
-                That’s why I also really enjoy mentoring people, promoting design
-                methodologies, improving team relationships and making bridges
-                between design and engineering.
+                I have also played a key role in troubleshooting complex production issues, 
+                implementing long-term solutions, and ensuring high system availability. 
+                By collaborating with cross-functional teams.
               </div>
             </div>
             <div>
               <ul className="flex justify-center py-5 ">
                 <li className="mr-6">
                   <a
-                    href="mailto:hola@joseluis.design"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    <Image className="" src={emailIcon} alt="email" />
-                  </a>
-                </li>
-                <li className="mr-6">
-                  <a
-                    href="https://www.linkedin.com/in/joseluisgj/"
+                    href="https://www.linkedin.com/in/kalyan-p-50127b214/"
                     target="_blank"
                     rel="noreferrer"
                   >
                     <Image className="" src={linkedinIcon} alt="Linkdin" />
-                  </a>
-                </li>
-                <li className="mr-6">
-                  <a
-                    href="https://twitter.com/jose_luis_gj"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    <Image className="" src={twitterIcon} alt="Twitter" />
-                  </a>
-                </li>
-                <li className="mr-6">
-                  <a
-                    href="https://github.com/JoseLuisGJ"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    <Image className="" src={githubIcon} alt="Github" />
-                  </a>
-                </li>
-                <li className="mr-6">
-                  <a
-                    href="https://medium.com/@joseluisgj"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    <Image className="" src={mediumIcon} alt="Medium" />
                   </a>
                 </li>
               </ul>

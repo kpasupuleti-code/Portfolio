@@ -100,7 +100,7 @@ export default function GlitchBoy() {
       color: 0xffffff,
     });
     sprite = new THREE.Sprite(spriteMaterial);
-    sprite.scale.set(120, 95, 1); 
+    sprite.scale.set(75,95,1); 
     scene.add(sprite);
     sprite.position.x = 0;
     sprite.position.y = -15;

@@ -1,151 +1,156 @@
-// React
-import { useEffect, useContext } from "react";
-// NextJS
+import { useEffect, useRef } from "react";
 import Head from "next/head";
 // Animations
-import {parallaxBlockImages,revealWhenScroll, revealFromCenter} from "../../components/utils/animation";
+// import {parallaxBlockImages,revealWhenScroll, revealFromCenter} from "../../components/utils/animation";
 // Project building blocks
 import ProjectCover from "../../components/projects/projectCover";
 import ProjectBlock from "../../components/projects/projectBlock";
 import ProjectFooter from "../../components/projects/projectFooter";
+import newrelicCoverHero1 from "../../public/assets/qatium-cover-hero-1.png";
+import newrelicCoverBackground from "../../public/assets/qatium-cover-background.jpg";
 // Images import
-import qatiumCoverHero from "../../public/assets/qatium-cover-hero.png";
-import qatiumCoverHero1 from "../../public/assets/qatium-cover-hero-1.png";
-import qatiumCoverHero2 from "../../public/assets/qatium-cover-hero-2.png";
-import qatiumCoverHero3 from "../../public/assets/qatium-cover-hero-3.png";
-import qatiumCoverHero4 from "../../public/assets/qatium-cover-hero-4.png";
+/*import newrelicCoverHero from "../../public/assets/newrelic-cover-hero.png";
+import newrelicCoverHero2 from "../../public/assets/newrelic-cover-hero-2.png";
+import newrelicCoverHero3 from "../../public/assets/newrelic-cover-hero-3.png";
+
+import newrelicCoverBackground from "../../public/assets/newrelic-cover-background.jpg";
+import newrelicEntity1 from "../../public/assets/newrelic-entity-1.png";
+import newrelicEntity2 from "../../public/assets/newrelic-entity-2.png";
+import newrelicEntity3 from "../../public/assets/newrelic-entity-3.png";
+import newrelicEntity4 from "../../public/assets/newrelic-entity-4.png";
+import newrelicEntity5 from "../../public/assets/newrelic-entity-5.png";
+import newrelicEntity6 from "../../public/assets/newrelic-entity-6.png";
+import newrelicEntity7 from "../../public/assets/newrelic-entity-7.png";
+import newrelicNavigation1 from "../../public/assets/newrelic-navigation-1.png";
+import newrelicNavigation2 from "../../public/assets/newrelic-navigation-2.png";
+import newrelicNavigation3 from "../../public/assets/newrelic-navigation-3.png";
+import newrelicNavigation4 from "../../public/assets/newrelic-navigation-4.png";
+import newrelicHomepage1 from "../../public/assets/newrelic-homepage-1.png";
+import newrelicHomepage2 from "../../public/assets/newrelic-homepage-2.png";
+import newrelicHomepage3 from "../../public/assets/newrelic-homepage-3.png";
+import newrelicHomepage4 from "../../public/assets/newrelic-homepage-4.png";
+import newrelicHomepage5 from "../../public/assets/newrelic-homepage-5.png";
+import newrelicCapabilities1 from "../../public/assets/newrelic-capabilities-1.png";
+import newrelicCapabilities2 from "../../public/assets/newrelic-capabilities-2.png";
+import newrelicCapabilities3 from "../../public/assets/newrelic-capabilities-3.png";
+import newrelicCapabilities4 from "../../public/assets/newrelic-capabilities-4.png";
+import newrelicCapabilities5 from "../../public/assets/newrelic-capabilities-5.png";
+import newrelicFigmaWorkflow1 from "../../public/assets/newrelic-figma-workflow-1.png";
+import newrelicFigmaWorkflow2 from "../../public/assets/newrelic-figma-workflow-2.png";
+import newrelicFigmaWorkflow3 from "../../public/assets/newrelic-figma-workflow-3.png";*/
+
 import qatiumCoverBackground from "../../public/assets/qatium-cover-background.jpg";
-import qatiumIllustration1 from "../../public/assets/qatium-illustration-1.png";
-import qatiumIllustration2 from "../../public/assets/qatium-illustration-2.png";
-import qatiumMockup1 from "../../public/assets/qatium-mockup-1.png";
-import qatiumMockup2 from "../../public/assets/qatium-mockup-2.png";
-import qatiumMockup3 from "../../public/assets/qatium-mockup-3.png";
-import qatiumDsTokens1 from "../../public/assets/qatium-ds-tokens-1.png";
-import qatiumDsTokens2 from "../../public/assets/qatium-ds-tokens-2.png";
-import qatiumDsTokens3 from "../../public/assets/qatium-ds-tokens-3.png";
-import qatiumDsTokens4 from "../../public/assets/qatium-ds-tokens-4.png";
-import qatiumDsComponents1 from "../../public/assets/qatium-ds-components-1.png";
-import qatiumDsComponents2 from "../../public/assets/qatium-ds-components-2.png";
-import qatiumDsComponents3 from "../../public/assets/qatium-ds-components-3.png";
-import qatiumDsComponents4 from "../../public/assets/qatium-ds-components-4.png";
-import qatiumRoadmap from "../../public/assets/qatium-roadmap.png";
-import goaiguaCoverBackground from "../../public/assets/goaigua-cover-background.jpg";
 
-export default function Qatium(props) {
-  useEffect(() => {    
+export default function NewRelic(props) {
+  useEffect(() => {
+    // scroll to top on page load
     window.scrollTo(0, 0);
-    animateUI();
-    return () => {};
-  }, []);
-
-
+  },[]);
+  
   const animateUI = () => {
     revealFromCenter(".reveal-hero-1");
     parallaxBlockImages(".parallax-block-1");
     parallaxBlockImages(".parallax-block-2");
+    parallaxBlockImages(".parallax-block-3");
+    parallaxBlockImages(".parallax-block-4");
+    parallaxBlockImages(".parallax-block-5");
     revealWhenScroll();
   };
 
   return (
     <>
       <Head>
-      <title>José Luis González - Portfolio - Qatium</title>
-        <meta name="description" content="Projects and use cases working at Qatium as a Head of design and UX Engineer"/>
-        <link rel="preload" href="/assets/qatium-cover-hero-1.png" as="image" />
-        <link rel="preload" href="/assets/qatium-cover-hero-2.png" as="image" />
-        <link rel="preload" href="/assets/qatium-cover-hero-3.png" as="image" />
-        <link rel="preload" href="/assets/qatium-cover-hero-4.png" as="image" />
-        <link rel="preload" href="/assets/qatium-cover-background.jpg" as="image" />
+        <title>Kalyan Pasupuleti - Portfolio - Apex Health</title>
+        <meta name="description" content="Projects and use cases working at New Relic as a Senior Product Designer"/>
+        <link rel="preload" href="/assets/  " as="image" />
+        <link rel="preload" href="/assets/newrelic-cover-hero-2.png" as="image" />
+        <link rel="preload" href="/assets/newrelic-cover-hero-3.png" as="image" />
+        <link rel="preload" href="/assets/newrelic-cover-background.jpg" as="image" />
+
       </Head>
-      <div className={`mb-48 `}>
+      <div className={`mb-48`} >
         <ProjectCover
-          title="Product "
-          subtitle="Qatium"
-          role="Head of design<br/>UX engineer"
-          client="Qatium"
-          heroImage={qatiumCoverHero}
-          heroImages={[qatiumCoverHero1, qatiumCoverHero2, qatiumCoverHero3,qatiumCoverHero4]}
+          title="Client"
+          subtitle="Apex Health Solutions"
+          role="Java Full Stack Developer"
+          client="Apex Health Solutions"
+          heroImage={newrelicCoverHero1}
+          heroImages={[newrelicCoverHero1]}
           className="reveal-hero-1"
-          backgroundImage={qatiumCoverBackground}
-          url="www.qatium.com"
+          backgroundImage={newrelicCoverBackground}
+          url="www.apexhealthservices.net"
         />
         <ProjectBlock
           type={1}
+          pushTop
+          pushBottom
+          backgroundColor="#161C22"
+          texts={[
+            "About the Client",
+            "Apex Health Solutions is a healthcare-focused organization supporting business applications, data workflows, and enterprise services. The client needed reliable, scalable, and secure application systems to support business users, internal operations, and data-driven workflows.",
+          ]}
+        />
+        <ProjectBlock
+          type={1}
+          pushTop
+          pushBottom
           backgroundColor="#3C3B59"
-          images={[qatiumIllustration1]}
+         //images={[newrelicEntity1, newrelicEntity2, newrelicEntity3, newrelicEntity4, newrelicEntity5, newrelicEntity6, newrelicEntity7]}
           texts={[
-            "The product",
-            "Qatium is a disruptive water management system which breaks the traditional workflows and ways to work in the industry. It democratizes the access to that service to any kind of city, government or management company no matter the data, knowledge or budget they have.",
-            "Its AI model, and ways to infer and ingest relevant data throughout different geospatial resources filling that gap and unleashing the potential of serving better water quality service to the citizens, save water leaks extra costs and be ready to solve the inevitable water scarcity.",
+            "Project I Worked On",
+            "I worked on enterprise Java applications related to withholding returns, employer CRUD services, business workflows, and backend service integrations. The project involved developing scalable microservices, REST and SOAP APIs, database-driven modules, and reactive applications to improve application performance, maintainability, and service communication.",
           ]}
         />
         <ProjectBlock
-          type={3}
+          type={1}
+          pushTop
+          pushBottom
           backgroundColor="#22222E"
-          images={[qatiumIllustration2]}
+          //images={[newrelicNavigation1, newrelicNavigation4, newrelicNavigation2, newrelicNavigation3 ]}
           texts={[
-            "Lean and Agile startup mindset",
-            "From creating different probes of concepts and MVPs either making designs or coding experiences being the first and unique Product Designer at the company to consolidating and leading a small product design team composed by UX Researchers, Product Designers and Frontend UI. Driving branding and product market fit definition and service design using Design Thinking, UX Lean and Agile methodologies.",
+            "My Role and Responsibilities",
+            "As a Senior Java Developer, I was responsible for designing, developing, and deploying Java-based applications using Java 8, Spring Boot, JPA, JSP, IBM WebSphere, and microservices architecture. I developed RESTful APIs, worked on SOAP services, implemented Kafka-based messaging, optimized IBM DB2 queries, and supported CI/CD pipelines using Jenkins, Maven, Git, and Docker. I also worked closely with business users, QA teams, DevOps engineers, and business analysts to gather requirements, build new features, troubleshoot production issues, and deliver high-quality software in Agile sprints.",
           ]}
         />
         <ProjectBlock
-          type={2}
-          backgroundColor="#22222E"
-          images={[qatiumMockup1]}
-        />
-        <ProjectBlock
-          type={4}
-          backgroundColor="#22222E"
-          texts={[
-            "In context data visualization",
-            "Advanced and very experiential data visualization design using interactive maps, charts, GIS Data in maps and KPIs dashboards all in context.",
-          ]}
-        />
-        <ProjectBlock
-          type={2}
-          backgroundColor="#22222E"
-          images={[qatiumMockup2]}
-        />
-        <ProjectBlock
-          type={2}
-          backgroundColor="#22222E"
-          images={[qatiumMockup3]}
-        />
-        <ProjectBlock
-          className="parallax-block-2"
-          offsetLeft
-          type={5}
+          type={1}
+          pushTop
+          pushBottom
           backgroundColor="#3C3B59"
-          images={[qatiumDsTokens1,qatiumDsTokens2,qatiumDsTokens3,qatiumDsTokens4]}
+          //images={[newrelicHomepage1, newrelicHomepage2, newrelicHomepage3, newrelicHomepage4, newrelicHomepage5]}
           texts={[
-            "Qube Design System ",
-            "Definition and implementation of the Design System for design and dev teams managing documentation, design tokens, components, assets, layouts and typography. ",
+            "My Impact",
+            "I helped improve application scalability, performance, and reliability by developing microservices, optimizing database queries, implementing pagination for large datasets, and improving backend processing. One key impact was improving the withholding returns application performance by 40% using Java 8, Spring Boot, and reactive programming concepts. I also improved system monitoring and troubleshooting by using Elasticsearch for log analysis, strengthening exception handling, supporting production issue resolution, and automating CI/CD pipelines with Git, Jenkins, and JIRA.",
           ]}
         />
         <ProjectBlock
-          className="parallax-block-1"
-          type={6}
+          type={1}
+          pushTop
+          pushBottom
           backgroundColor="#22222E"
-          images={[qatiumDsComponents1,qatiumDsComponents2,qatiumDsComponents3,qatiumDsComponents4]}
-        />
-        <ProjectBlock
-          reverse
-          type={3}
-          backgroundColor="#3C3B59"
-          images={[qatiumRoadmap]}
+          //images={[newrelicCapabilities1,newrelicCapabilities2,newrelicCapabilities3,newrelicCapabilities4,newrelicCapabilities5]}
           texts={[
-            "Open and collaborative roadmap",
-            "Public and collaborative product roadmap based on users and partners requests and company suggestions where users can vote and be part of it.",
+            "Tech Stack I Used",
+            "Backend: Java 8, Spring Boot, JPA, JSP, Microservices APIs & Integration: REST APIs, SOAP Web Services, XML, JSON, Kafka Reactive & Messaging: Project Reactor, Kafka-based messaging Database: IBM DB2, SQL, Stored Procedures, Indexing, Query Optimization DevOps & Build Tools: Docker, Kubernetes, Jenkins, Maven, Git Servers & Tools: IBM WebSphere, JIRA, GitHub Security & Monitoring: Spring Security, OAuth2, Elasticsearch, Logging, Exception Handling",
           ]}
         />
+         <ProjectBlock
+          type={1}
+          pushTop
+          pushBottom
+          backgroundColor="#3C3B59"
+          //images={[newrelicFigmaWorkflow1,newrelicFigmaWorkflow2,newrelicFigmaWorkflow3]}
+          texts={[
+            "How I Enjoyed Working on This Project",
+            "I enjoyed working on this project because it gave me strong hands-on experience in building enterprise healthcare-related applications using Java, Spring Boot, microservices, Kafka, and cloud-ready deployment practices. I liked solving performance issues, improving API reliability, optimizing database queries, and supporting production systems. This project helped me grow as a backend developer because I worked closely with multiple teams, handled real business requirements, improved application performance, and contributed to stable, secure, and scalable application delivery.",
+          ]}
+        />
+    
       </div>
-      <ProjectFooter
-        {...props}
-        backgroundColor="#22222E"
-        backgroundImage={goaiguaCoverBackground}
-        title="GoAigua"
-        url="goaigua"
-      />
+      
     </>
   );
 }
+
+//#3C3B59
+//#22222E
